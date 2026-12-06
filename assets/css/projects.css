@@ -16,7 +16,7 @@
 /* Projects gallery */
 .projects-page { padding-top: 30px; }
 .project-grid {
-  width: min(100%, 820px);
+  width: 100%;
   margin-inline: auto;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

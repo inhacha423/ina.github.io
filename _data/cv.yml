@@ -75,6 +75,9 @@ teaching:
   organization: Life and Humanities (100.165), Seoul National University
   detail: Student Tutor
 invited_talks:
+- date: Nov 2026
+  organization: Invited Talk, STS Syposium, Georgia Tech
+  detail: 'AI Reconfiguration in Design Work Practices'
 - date: Jul 2026
   organization: Panel, Warfare of Art and Law podcast
   detail: AI, Art & IP
@@ -109,6 +112,8 @@ invited_talks:
 academic_services:
 - heading: Editorial & Program Committee
   entries:
+  - date: '2027'
+    organization: ACM DIS Paper
   - date: '2026'
     organization: ACM CSCW Poster AC
   - date: '2026'
