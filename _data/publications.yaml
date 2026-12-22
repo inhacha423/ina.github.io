@@ -1,19 +1,33 @@
 ---
 papers:
-- title: 'The Acceleration Trap: “Throwing Spaghetti at the Wall” When Integrating
-    GenAI into Legacy Products'
-  venue: In Review
-  links: []
-  year: In Review
-- title: 'A Systematic Review of AI-at-Work Research in HCI: What We Study, How We
-    Study It, and What Should Come Next'
-  venue: In Review
-  links: []
-  year: In Review
 - title: 'Between Claimed and Realized Sovereignty: Critical Frameworks for AI Sovereignty'
   venue: In Review
   links: []
   year: In Review
+- title: 'The Acceleration Trap: “Throwing Spaghetti at the Wall” When Integrating
+    GenAI into Legacy Products'
+  authors: <b><span class="thisauthor">Inha Cha</span></b>, Jatinder Singh, Nancy K Baym,
+    Richmond Y. Wong, Agathe Balayn
+  venue: ACM Conference on Human Factors in Computing Systems 2027 (To Appear)
+  venue_short: CHI 2027 (To Appear)
+  links: []
+  year: '2027'
+- title: 'A Systematic Review of AI-at-Work Research in HCI: What We Study, How We
+    Study It, and What Should Come Next'
+  authors: <b><span class="thisauthor">Inha Cha</span></b>, Hyesoo Park, Pyeonghwa Kim,
+    and EunJeong Cheon
+  venue: ACM Conference on Human Factors in Computing Systems 2027 (To Appear)
+  venue_short: CHI 2027 (To Appear)
+  links: []
+  year: '2027'
+- title: Understanding Care Ecologies Through Technology Use Among Conscripts in
+    Korean Military Units
+  authors: Eunki Jeong, <b><span class="thisauthor">Inha Cha</span></b>, Soojin Chang,
+    Hyun Kwon
+  venue: ACM Conference on Human Factors in Computing Systems 2027 (To Appear)
+  venue_short: CHI 2027 (To Appear)
+  links: []
+  year: '2027'
 - title: 'Navigating Organizational Infrastructures: Addressing Ethics Uncertainty
     Experienced by Middle Managers in AI Development'
   authors: Ajit Pillai*, <b><span class="thisauthor">Inha Cha</span></b>*, and Richmond
